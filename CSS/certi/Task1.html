@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Application Profile</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      padding: 60px 20px 20px 20px; /* Top padding prevents overlap with the top-left name */
+      background-color: #f9f9f9;
+    }
+
+    /* Top-Left Name Styling */
+    .top-left-name {
+      position: fixed; /* Keeps it pinned to the top-left */
+      top: 15px;
+      left: 20px;
+      font-size: 20px;
+      font-weight: bold;
+      color: #222222;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    /* Application Form Container */
+    .app-container {
+      max-width: 500px;
+      background: #ffffff;
+      padding: 20px;
+      border: 1px solid #cccccc;
+      border-radius: 6px;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    input {
+      width: 100%;
+      padding: 8px;
+      border: 1px solid #aaaaaa;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top-Left Name -->
+  <div class="top-left-name">YOUR NAME</div>
+
+  <!-- Application Fields -->
+  <div class="app-container">
+    <form>
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Enter your email">
+      </div>
+      <div class="form-group">
+        <label for="phone">Phone</label>
+        <input type="tel" id="phone" placeholder="Enter your phone">
+      </div>
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+
+</body>
+</html>

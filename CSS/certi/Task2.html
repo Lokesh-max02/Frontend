@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    /* Purple Navigation Banner */
+    #home {
+      background-color: #7600bc;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: white;
+    }
+
+    /* Task 1: Top-Left Profile Name & Contact Info */
+    .profile_name {
+      float: left;
+      padding-left: 1cm;
+      color: white;
+    }
+
+    .profile_name h2 {
+      font-size: 24px;
+      font-weight: normal;
+      margin-bottom: 5px;
+    }
+
+    .contact_info {
+      font-size: 13px;
+      font-style: italic;
+      display: flex;
+      align-items: center;
+      margin-top: 3px;
+    }
+
+    .contact_info img {
+      width: 16px;
+      margin-right: 8px;
+    }
+
+    /* Task 2: Navigation Bar & Hover Effects */
+    .topdiv {
+      float: right;
+      padding-right: 1cm;
+    }
+
+    .topmenu {
+      color: lightgray;
+      margin: 10px;
+      padding: 10px 15px;
+      font-size: 18px;
+      text-decoration: none;
+    }
+
+    .topmenu:hover {
+      color: white;
+      font-weight: bolder;
+      text-decoration: underline;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header / Navigation Bar -->
+  <nav id="home">
+    <!-- Top-Left Name & Contact (Task 1) -->
+    <div class="profile_name">
+      <h2>Jane Doe</h2>
+      <div class="contact_info">
+        <span>&#9993; jdoe@jeemail.com</span>
+      </div>
+      <div class="contact_info">
+        <span>&#9742; +13456764598</span>
+      </div>
+    </div>
+
+    <!-- Top-Right Navigation Options (Task 2) -->
+    <div class="topdiv">
+      <a class="topmenu" href="#about-me">About Me</a>
+      <a class="topmenu" href="#skills">Skills</a>
+      <a class="topmenu" href="#projects">Projects</a>
+      <a class="topmenu" href="#recommendations">Recommendations</a>
+    </div>
+  </nav>
+
+</body>
+</html>
