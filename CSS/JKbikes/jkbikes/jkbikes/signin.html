@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign in | JK Bikes</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="images/logo-removebg-preview.png">
+</head>
+<body>
+<header><a href="index.html"><img src="images/logo-removebg-preview.png" alt="JK Bikes" width="90"></a>
+<nav><a href="index.html">Home</a><a href="index.html#about">About</a><a href="index.html#services">Services</a><a href="index.html#packages">Packages</a><a href="index.html#franchise">Franchise and partners</a><a href="signin.html">Sign in</a></nav>
+<img src="images/play_logo.png" alt="Get the app" width="140"></header>
+
+<form class="box card" onsubmit="event.preventDefault();document.getElementById('msg').textContent='Accounts are not available yet. Please call +91 93614 50023.'">
+<h1>Sign in</h1>
+<label>Email<input type="email" required></label>
+<label>Password<input type="password" required></label>
+<button>Sign in</button><p id="msg" role="status"></p></form>
+<footer>© Copyright 2024. All rights reserved.</footer>
+</body>
+</html>

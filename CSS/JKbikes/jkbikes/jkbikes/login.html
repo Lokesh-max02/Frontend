@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get an estimate | JK Bikes</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="images/logo-removebg-preview.png">
+</head>
+<body>
+<header><a href="index.html"><img src="images/logo-removebg-preview.png" alt="JK Bikes" width="90"></a>
+<nav><a href="index.html">Home</a><a href="index.html#about">About</a><a href="index.html#services">Services</a><a href="index.html#packages">Packages</a><a href="index.html#franchise">Franchise and partners</a><a href="signin.html">Sign in</a></nav>
+<img src="images/play_logo.png" alt="Get the app" width="140"></header>
+
+<form class="box card" name="estimate" method="POST" data-netlify="true">
+<input type="hidden" name="form-name" value="estimate">
+<h1>Get an estimate</h1><p>Tell us about your bike and our team will send you a quote.</p>
+<label>Name<input name="name" required></label>
+<label>Phone<input name="phone" type="tel" pattern="[0-9]{10}" maxlength="10" required></label>
+<label>Part<select name="part" required><option value="" disabled selected>Select part</option><option>Engine</option><option>Spare parts</option><option>Disc brake</option><option>Piston</option></select></label>
+<label>Total km run<select name="km" required><option value="" disabled selected>Select range</option><option>0-5000</option><option>5000-10000</option><option>10000-15000</option><option>15000-20000</option><option>20000+</option></select></label>
+<label class="row"><input type="checkbox" name="engine-problem"> Engine problem</label>
+<label class="row"><input type="checkbox" name="accident-damage"> Accidental damage</label>
+<label class="row"><input type="checkbox" name="pickup-drop"> Pickup and drop</label>
+<label>Additional information<textarea name="message" rows="3"></textarea></label>
+<button>Send request</button></form>
+<footer>© Copyright 2024. All rights reserved.</footer>
+</body>
+</html>
